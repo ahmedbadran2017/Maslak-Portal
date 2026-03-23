@@ -1,0 +1,69 @@
+{%- extends "templates/web.html" %}
+
+{%- block head %}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maslak Group Portal</title>
+{{ include_style("maslak_portal.bundle.css") }}
+<style>
+  /* Hide Frappe's default website chrome */
+  .web-footer, .website-footer,
+  .navbar, .web-navbar,
+  .page-header, .page-header-wrapper,
+  .website-image-banner, .hero-banner,
+  .banner-image, .web-banner,
+  footer, nav.navbar {
+    display: none !important;
+  }
+  /* Remove ALL Frappe/Bootstrap container width limits */
+  .main-section,
+  [data-page-container],
+  .container[data-page-container],
+  .main-section > .container,
+  [data-page-container] > .container,
+  .page-content-wrapper,
+  section.container,
+  .web-content .container,
+  .container:has(#app) {
+    max-width: 100% !important;
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  #app {
+    min-height: 100vh;
+    width: 100%;
+  }
+  body {
+    overflow-x: hidden;
+  }
+</style>
+{%- endblock %}
+
+{%- block navbar %}
+<!-- Override: hide Frappe navbar -->
+{%- endblock %}
+
+{%- block hero %}
+<!-- Override: hide Frappe hero/banner -->
+{%- endblock %}
+
+{%- block header %}
+<!-- Override: hide Frappe page header -->
+{%- endblock %}
+
+{%- block page_content %}
+<div id="app"></div>
+{%- endblock %}
+
+{%- block footer %}
+<!-- Override: hide Frappe footer -->
+{%- endblock %}
+
+{%- block script %}
+<script>
+  window.csrf_token = "{{ frappe.session.csrf_token }}";
+  window.site_name = "{{ frappe.local.site }}";
+</script>
+{{ include_script("maslak_portal.bundle.js") }}
+{%- endblock %}

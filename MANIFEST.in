@@ -1,0 +1,17 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include maslak_portal *.css
+recursive-include maslak_portal *.csv
+recursive-include maslak_portal *.html
+recursive-include maslak_portal *.ico
+recursive-include maslak_portal *.js
+recursive-include maslak_portal *.json
+recursive-include maslak_portal *.md
+recursive-include maslak_portal *.png
+recursive-include maslak_portal *.py
+recursive-include maslak_portal *.svg
+recursive-include maslak_portal *.txt

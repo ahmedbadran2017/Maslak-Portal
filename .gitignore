@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Node
+frontend/node_modules/
+frontend/.vite/
+
+# Built bundles (regenerated via npm run build)
+maslak_portal/public/maslak_portal.bundle.js
+maslak_portal/public/maslak_portal.bundle.css
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Frappe
+*.pyc
